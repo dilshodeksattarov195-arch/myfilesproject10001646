@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "notifycync",
+        "uuid": 13505430,
+        "checksum": "60zw1"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
